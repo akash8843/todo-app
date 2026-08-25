@@ -1,0 +1,247 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 70px 20px;
+
+    background:
+        radial-gradient(circle at top left, #6c63ff, transparent 35%),
+        radial-gradient(circle at bottom right, #00c6ff, transparent 35%),
+        #111827;
+
+    color: white;
+}
+
+
+/* =========================
+   MAIN TITLE
+========================= */
+
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+
+    margin-bottom: 35px;
+
+    letter-spacing: 1px;
+
+    text-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+input {
+    width: 330px;
+
+    padding: 15px 18px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    color: white;
+
+    font-size: 16px;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+input:focus {
+    border-color: #8b5cf6;
+
+    box-shadow:
+        0 0 0 3px rgba(139, 92, 246, 0.2),
+        0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================
+   ADD BUTTON
+========================= */
+
+body > button {
+    margin-left: 8px;
+
+    padding: 15px 22px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #8b5cf6, #6366f1);
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+
+    transition: all 0.25s ease;
+}
+
+body > button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 28px rgba(99, 102, 241, 0.45);
+}
+
+body > button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================
+   TODO LIST
+========================= */
+
+ul {
+    width: 500px;
+
+    max-width: 100%;
+
+    margin-top: 40px;
+
+    list-style: none;
+}
+
+
+/* =========================
+   TODO ITEM
+========================= */
+
+li {
+    min-height: 60px;
+
+    margin-bottom: 15px;
+
+    padding: 14px 16px 14px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.20);
+
+    color: white;
+
+    font-size: 17px;
+
+    transition: all 0.25s ease;
+}
+
+li:hover {
+    transform: translateX(5px);
+
+    background: rgba(255, 255, 255, 0.15);
+
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+.del {
+    padding: 8px 13px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: rgba(239, 68, 68, 0.9);
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.del:hover {
+    background: #ef4444;
+
+    transform: scale(1.08);
+
+    box-shadow: 0 5px 15px rgba(239, 68, 68, 0.3);
+}
+
+.del:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding-top: 50px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    input {
+        width: 65%;
+    }
+
+    body > button {
+        padding: 15px 16px;
+    }
+
+    ul {
+        width: 100%;
+    }
+
+    li {
+        font-size: 16px;
+    }
+}
